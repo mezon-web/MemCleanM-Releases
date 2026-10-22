@@ -6,18 +6,18 @@
 
 現在の配布版は **v0.3.2（プレビュー版）** です。
 
-- [MemCleanM-v0.3.2-win-x64.zip](https://github.com/mezon-web/MemCleanM-Releases/releases/download/v0.3.2/MemCleanM-v0.3.2-win-x64.zip)
-- [SHA-256確認用ファイル](https://github.com/mezon-web/MemCleanM-Releases/releases/download/v0.3.2/MemCleanM-v0.3.2-win-x64.zip.sha256.txt)
+- [MemCleanM-v0.3.2.zip](https://github.com/mezon-web/MemCleanM-Releases/releases/download/v0.3.2/MemCleanM-v0.3.2.zip)
+- [SHA-256確認用ファイル](https://github.com/mezon-web/MemCleanM-Releases/releases/download/v0.3.2/MemCleanM-v0.3.2.zip.sha256.txt)
 - [画面付きHTMLマニュアル](https://github.com/mezon-web/MemCleanM-Releases/releases/download/v0.3.2/MemCleanM-v0.3.2-Manual-ja.html)（ダウンロードしてブラウザーで開く）
 - [リリースの説明](https://github.com/mezon-web/MemCleanM-Releases/releases/tag/v0.3.2) / [配布一覧](https://github.com/mezon-web/MemCleanM-Releases/releases)
 
 Windows 11 x64で検証しています。Windows 10 x64は実機未検証です。.NETランタイムを同梱し、インストールや管理者権限は不要です。
 
-ZIPを展開し、`MemCleanM.exe`を起動してください。ZIPにはアプリと`使い方.html`が入っています。このリポジトリは案内・配布専用です。GitHubが自動表示する「Source code」のZIP/tar.gzはこの案内リポジトリの内容で、アプリ本体やアプリのソースコードではありません。
+ZIPを展開し、`MemCleanM-v0.3.2` フォルダ内の `MemCleanM.exe`を起動してください。ZIPにはアプリと`使い方.html`が入っています。このリポジトリは案内・配布専用です。GitHubが自動表示する「Source code」のZIP/tar.gzはこの案内リポジトリの内容で、アプリ本体やアプリのソースコードではありません。
 
 ## 使い方
 
-1. ZIPを展開して`MemCleanM.exe`を起動します。
+1. ZIPを展開して`MemCleanM-v0.3.2` フォルダ内の`MemCleanM.exe`を起動します。
 2. しばらく使わないアプリの左端にチェックを入れます。
 3. 左下の選択件数で対象を確認し、「選択プロセスを整理」を押します。
 4. 下部の結果を確認します。詳細は結果のボタン、過去の記録は「実行履歴」へ。
@@ -53,8 +53,8 @@ Windowsの機能で対象プロセスのRAM常駐量を縮小します。アプ�
 ZIPとSHA-256確認用ファイルを同じフォルダへ保存し、PowerShellで比較してください。
 
 ```powershell
-Get-FileHash .\MemCleanM-v0.3.2-win-x64.zip -Algorithm SHA256
-Get-Content .\MemCleanM-v0.3.2-win-x64.zip.sha256.txt
+Get-FileHash .\MemCleanM-v0.3.2.zip -Algorithm SHA256
+Get-Content .\MemCleanM-v0.3.2.zip.sha256.txt
 ```
 
 ## 変更履歴
