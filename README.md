@@ -11,7 +11,7 @@
 - [画面付きHTMLマニュアル](https://github.com/mezon-web/MemCleanM-Releases/releases/download/v0.3.2/MemCleanM-v0.3.2-Manual-ja.html)（ダウンロードしてブラウザーで開く）
 - [リリースの説明](https://github.com/mezon-web/MemCleanM-Releases/releases/tag/v0.3.2) / [配布一覧](https://github.com/mezon-web/MemCleanM-Releases/releases)
 
-Windows 11 x64で検証しています。Windows 10 x64は実機未検証です。.NETランタイムを同梱し、インストールや管理者権限は不要です。
+Windows 11 x64で検証しています。Windows 10 x64は実機未検証です。.NETは同梱していません。[.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0)を別途インストールしてください。アプリは管理者権限なしで実行できます。
 
 ZIPを展開し、`MemCleanM-v0.3.2` フォルダ内の `MemCleanM.exe`を起動してください。ZIPにはアプリと`使い方.html`が入っています。このリポジトリは案内・配布専用です。GitHubが自動表示する「Source code」のZIP/tar.gzはこの案内リポジトリの内容で、アプリ本体やアプリのソースコードではありません。
 
@@ -60,3 +60,4 @@ Get-Content .\MemCleanM-v0.3.2.zip.sha256.txt
 ## 変更履歴
 
 [v0.3.2の変更内容](release-notes/v0.3.2.md)
+
