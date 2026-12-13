@@ -9,7 +9,7 @@
 - [MemCleanM-v0.3.3.zip](https://github.com/mezon-web/MemCleanM-Releases/releases/download/v0.3.3/MemCleanM-v0.3.3.zip)
 - [SHA-256確認用ファイル](https://github.com/mezon-web/MemCleanM-Releases/releases/download/v0.3.3/MemCleanM-v0.3.3.zip.sha256.txt)
 - [画面付きHTMLマニュアル](https://github.com/mezon-web/MemCleanM-Releases/releases/download/v0.3.3/MemCleanM-v0.3.3-Manual-ja.html)（ダウンロードしてブラウザーで開く）
-- [リリースの説明](https://github.com/mezon-web/MemCleanM-Releases/releases/tag/v0.3.3) / [配布一覧](https://github.com/mezon-web/MemCleanM-Releases/releases)
+- [更新内容](https://github.com/mezon-web/MemCleanM-Releases/releases/tag/v0.3.3) · [変更履歴](CHANGELOG.md) · [過去のリリース](https://github.com/mezon-web/MemCleanM-Releases/releases)
 
 Windows 11 x64で検証しています。Windows 10 x64は実機未検証です。.NETは同梱していません。[.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0)を別途インストールしてください。アプリは管理者権限なしで実行できます。
 
@@ -56,8 +56,3 @@ ZIPとSHA-256確認用ファイルを同じフォルダへ保存し、PowerShell
 Get-FileHash .\MemCleanM-v0.3.3.zip -Algorithm SHA256
 Get-Content .\MemCleanM-v0.3.3.zip.sha256.txt
 ```
-
-## 変更履歴
-
-[v0.3.3の変更内容](release-notes/v0.3.3.md) / [v0.3.2の変更内容](release-notes/v0.3.2.md)
-
