@@ -1,19 +1,16 @@
 # MemCleanM
 
-必要なアプリのために、バックグラウンドアプリのRAM常駐量を整理するWindows向けツールです。アプリごとのメモリ使用量を確認し、用途別プリセットと保護設定で整理対象を管理できます。
+しばらく使わないアプリを終了せずに、RAMの常駐量を一時的に減らすWindows向けツールです。用途別のプリセットと保護設定で整理対象を選べます。
 
-## ダウンロード
+> **更新後、最初にメモリを整理する前に、保護するアプリを再登録してください。**
 
-現在の配布版は **v0.3.3（プレビュー版）** です。
+**[プレビュー版をダウンロード](https://github.com/mezon-web/MemCleanM-Releases/releases/download/v0.3.3/MemCleanM-v0.3.3.zip)**　｜　v0.3.3・Windows x64・ZIP・約440 KB
 
-- [MemCleanM-v0.3.3.zip](https://github.com/mezon-web/MemCleanM-Releases/releases/download/v0.3.3/MemCleanM-v0.3.3.zip)
-- [SHA-256確認用ファイル](https://github.com/mezon-web/MemCleanM-Releases/releases/download/v0.3.3/MemCleanM-v0.3.3.zip.sha256.txt)
-- [画面付きHTMLマニュアル](https://github.com/mezon-web/MemCleanM-Releases/releases/download/v0.3.3/MemCleanM-v0.3.3-Manual-ja.html)（ダウンロードしてブラウザーで開く）
-- [更新内容](https://github.com/mezon-web/MemCleanM-Releases/releases/tag/v0.3.3) · [変更履歴](CHANGELOG.md) · [過去のリリース](https://github.com/mezon-web/MemCleanM-Releases/releases)
+[図解マニュアル（HTML）](https://github.com/mezon-web/MemCleanM-Releases/releases/download/v0.3.3/MemCleanM-v0.3.3-Manual-ja.html)　｜　[更新内容](https://github.com/mezon-web/MemCleanM-Releases/releases/tag/v0.3.3)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/MemCleanM-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/MemCleanM-Releases/releases/download/v0.3.3/MemCleanM-v0.3.3.zip.sha256.txt)
 
-Windows 11 x64で検証しています。Windows 10 x64は実機未検証です。.NETは同梱していません。[.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0)を別途インストールしてください。アプリは管理者権限なしで実行できます。
+Windows 11 x64で検証済みです。Windows 10 x64は実機未検証です。[.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) が必要です。管理者権限は不要です。
 
-ZIPを展開し、`MemCleanM-v0.3.3` フォルダ内の `MemCleanM.exe`を起動してください。ZIPにはアプリと`使い方.html`が入っています。このリポジトリは案内・配布専用です。GitHubが自動表示する「Source code」のZIP/tar.gzはこの案内リポジトリの内容で、アプリ本体やアプリのソースコードではありません。
+ZIPには `MemCleanM.exe` と `使い方.html` が入っています。「Source code」は配布用の資料です。本体は上のプレビュー版のZIPから取得してください。
 
 ## 画面イメージ
 
@@ -27,7 +24,7 @@ ZIPを展開し、`MemCleanM-v0.3.3` フォルダ内の `MemCleanM.exe`を起動
 
 ## 使い方
 
-1. ZIPを展開して`MemCleanM-v0.3.3` フォルダ内の`MemCleanM.exe`を起動します。
+1. 書き込み可能な場所にZIPを展開して`MemCleanM-v0.3.3` フォルダー内の`MemCleanM.exe`を起動します。
 2. しばらく使わないアプリの左端にチェックを入れます。
 3. 左下の選択件数で対象を確認し、「選択プロセスを整理」を押します。
 4. 下部の結果を確認します。詳細は結果のボタン、過去の記録は「実行履歴」へ。
@@ -56,13 +53,22 @@ Windowsの機能で対象プロセスのRAM常駐量を縮小します。アプ�
 
 ## 設定と更新
 
-設定・保護対象・プリセット・実行履歴を起動用EXEの隣の「UserData」に保存します。旧保存先のデータは残りますが、自動移行されず初期状態で始まります。今後の更新時は、終了後に「UserData」を新しいEXEの隣にコピーしてください。 保存先が書き込み不可の場合は起動時に警告して終了します。別の場所には保存しません。 整理を実行する前に、保護するアプリを再登録してください。`--data-dir` で保存先を指定することもできます。
+v0.3.3から、設定・保護対象・プリセット・実行履歴を起動用EXEの隣の`UserData`に保存します。
+
+- **v0.3.2以前からの更新**　旧保存先のデータはそのまま残ります。自動移行は行わず、初期状態で起動します。
+- **v0.3.3から次の版への更新**　アプリを終了し、`UserData` をフォルダーごと新しいEXEの隣にコピーしてください。
+
+保存先は `--data-dir` でも指定できます。書き込めない場合は警告を表示して終了します。別の場所には保存しません。
 
 ## ファイルの確認
 
-ZIPとSHA-256確認用ファイルを同じフォルダへ保存し、PowerShellで比較してください。
+ZIPとSHA-256確認用ファイルを同じフォルダーへ保存し、PowerShellで比較してください。
 
 ```powershell
 Get-FileHash .\MemCleanM-v0.3.3.zip -Algorithm SHA256
 Get-Content .\MemCleanM-v0.3.3.zip.sha256.txt
 ```
+
+## クレジット
+
+開発・発行　Mezon-R　｜　© 2026 Mezon-R
