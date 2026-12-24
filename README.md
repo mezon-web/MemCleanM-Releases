@@ -1,4 +1,4 @@
-# MemCleanM
+# MemCleanM　<sub><sup>[👏 Web拍手を送る](https://script.google.com/macros/s/AKfycbwu87NOfI1D063CgzvcfWmPQ9T2pOKdOXh_JVX5nop_zGRQxTA-IVnkT5i3uCxl1rCQSg/exec?app=TWVtQ2xlYW5N)</sup></sub>
 
 しばらく使わないアプリを終了せずに、RAMの常駐量を一時的に減らすWindows向けツールです。用途別のプリセットと保護設定で整理対象を選べます。
 
@@ -6,7 +6,7 @@
 
 **[プレビュー版をダウンロード](https://github.com/mezon-web/MemCleanM-Releases/releases/download/v0.3.3/MemCleanM-v0.3.3.zip)**　｜　v0.3.3・Windows x64・ZIP・約440 KB
 
-[図解マニュアル（HTML）](https://github.com/mezon-web/MemCleanM-Releases/releases/download/v0.3.3/MemCleanM-v0.3.3-Manual-ja.html)　｜　[更新内容](https://github.com/mezon-web/MemCleanM-Releases/releases/tag/v0.3.3)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/MemCleanM-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/MemCleanM-Releases/releases/download/v0.3.3/MemCleanM-v0.3.3.zip.sha256.txt)
+<sup>[図解マニュアル（HTML）](https://github.com/mezon-web/MemCleanM-Releases/releases/download/v0.3.3/MemCleanM-v0.3.3-Manual-ja.html)　｜　[更新内容](https://github.com/mezon-web/MemCleanM-Releases/releases/tag/v0.3.3)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/MemCleanM-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/MemCleanM-Releases/releases/download/v0.3.3/MemCleanM-v0.3.3.zip.sha256.txt)</sup>
 
 Windows 11 x64で検証済みです。Windows 10 x64は実機未検証です。[.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) が必要です。管理者権限は不要です。
 
